@@ -1,0 +1,29 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nothing To-Do</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Nothing To-Do</h1>
+    <h3 id="description">Si no tienes nada que hacer, puedes empezar revisando esta lista o añadir nuevas tareas con fecha de vencimiento.</h3>
+
+    <form id="todo-form">
+        <label for="todo-title">Tarea:</label>
+        <input type="text" id="todo-title" placeholder="Describe la tarea" required>
+
+        <label for="todo-due">Fecha de vencimiento:</label>
+        <input type="date" id="todo-due" required>
+
+        <button type="submit">Añadir tarea</button>
+    </form>
+
+    <div id="todo-list"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
