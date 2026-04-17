@@ -6,7 +6,7 @@ const todoDue = document.getElementById('todo-due');
 let tasks = [];
 
 function addTodo() {
-    const title = todoTitle.value;
+    const title = todoTitle.value.trim();
     const dueDate = todoDue.value;
 
     if (!title) {
